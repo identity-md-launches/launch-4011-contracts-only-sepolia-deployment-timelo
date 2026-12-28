@@ -1,0 +1,10 @@
+{
+  "kind": "evm_contracts",
+  "contracts": [
+    {
+      "contract": "TimeLockMerkleDropH21",
+      "constructorArgs": []
+    }
+  ],
+  "notes": "TimeLockMerkleDropH21 (TLMD21) is the standalone Sepolia claim vault for Hour 21 of the cee.wtf Secret Santa drop. It records one claim per index from Unix timestamp 1798725600 inclusive to 1798812000 exclusive, using the fixed Merkle root 0xc1cdb32978d33508c15b2352167019219ef1c07ddf88d7553c666f1390daa47f. Supply and fees are zero. Only the fixed owner can sweep native ETH at or after expiry."
+}
